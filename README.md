@@ -2,6 +2,25 @@
 
 **CAV**ity response at first-order **COEX**istence.
 
+For the revised paper, see [the three-figure reproduction package](rev2/).
+From the repository root run `bash rev2/reproduce.sh` with Python 3,
+NumPy, SciPy, pandas and Matplotlib installed. Set `PYTHON` to select
+an interpreter. This reanalyzes archived measurements without running
+new Monte Carlo simulations. Earlier releases and tests remain below.
+
+Figure 1 is an equation-of-state calculation. Figure 2 tests phase
+selection on the lattice; the separate-size test predicts the 64-by-64
+response using smaller lattices. Figure 3 reconstructs continuum cavity
+preferences from separate fluid and crystal trajectories, not a switching
+trajectory. The endpoint signs imply a reversal; the estimated crossing
+near 0.989 sphere diameters is not a directly sampled narrow bracket.
+
+As a check on the crystal input, the excess insertion volume per vacancy
+(about 0.00035 cubic diameters) times the lattice-site density (1.0373
+per cubic diameter) gives a filling probability near 0.00036. This
+agrees with [Pronk and Frenkel's tracked-vacancy result](https://doi.org/10.1063/1.1667880)
+at a nearby density; it does not independently determine the crossing.
+
 This repository contains the numerical code, frozen input data, derived data,
 figures, and tests for Louis-S. Bouchard's study of the extensive response to a
 local exclusion cavity at first-order coexistence.  It provides the numerical

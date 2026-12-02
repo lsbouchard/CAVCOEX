@@ -1,0 +1,181 @@
+{
+  "estimate": {
+    "maximum": 3.8162426472048363,
+    "radius_at_grid_maximum": 0.8025,
+    "fitted_root": 0.9890284552480749,
+    "vacancy_fraction": 0.0003018624694805157
+  },
+  "conditional_sampling_SE": {
+    "maximum": 0.014883548182328319,
+    "radius_at_grid_maximum": 0.0024494897427833435,
+    "fitted_root": 0.00013478166043802753,
+    "vacancy_fraction": 7.080267711177514e-06
+  },
+  "variations": {
+    "nominal": {
+      "maximum": 3.8162426472048363,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9890284552480749,
+      "vacancy_fraction": 0.0003018624694805157
+    },
+    "window 0.9 to 0.99, degree 3": {
+      "maximum": 3.826216817532705,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9891545588591802,
+      "vacancy_fraction": 0.0002979308906112103
+    },
+    "window 0.86 to 0.99, degree 3": {
+      "maximum": 3.8021186573023567,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9889165536234883,
+      "vacancy_fraction": 0.00030749731830396424
+    },
+    "window 0.88 to 0.98, degree 3": {
+      "maximum": 3.8136423804124107,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9890154074242972,
+      "vacancy_fraction": 0.0003028938928045179
+    },
+    "window 0.92 to 0.99, degree 2": {
+      "maximum": 3.7766412114830477,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9883965652160173,
+      "vacancy_fraction": 0.00031786515709274297
+    },
+    "window 0.94 to 0.99, degree 2": {
+      "maximum": 3.8101527693062636,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9887044254444144,
+      "vacancy_fraction": 0.00030428230547064586
+    },
+    "256 sites, direct vacancy calibration": {
+      "maximum": 3.843875897453592,
+      "radius_at_grid_maximum": 0.8050000000000002,
+      "fitted_root": 0.9891601971789814,
+      "vacancy_fraction": 0.00029136130574184153
+    },
+    "256 sites, fit vacancy calibration": {
+      "maximum": 3.8162426472048363,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9890284552480749,
+      "vacancy_fraction": 0.0003018624694805157
+    },
+    "500 sites, direct vacancy calibration": {
+      "maximum": 3.853020115560727,
+      "radius_at_grid_maximum": 0.8050000000000002,
+      "fitted_root": 0.9890964147272462,
+      "vacancy_fraction": 0.00028143933590439954
+    },
+    "500 sites, fit vacancy calibration": {
+      "maximum": 3.839558117579098,
+      "radius_at_grid_maximum": 0.8050000000000002,
+      "fitted_root": 0.9890326440677528,
+      "vacancy_fraction": 0.00028625359375824785
+    },
+    "fluid correction scale 0.0": {
+      "maximum": 3.8115954432845216,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9889431249389506,
+      "vacancy_fraction": 0.0003018624694805157
+    },
+    "fluid correction scale 0.8": {
+      "maximum": 3.8153132064207727,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9890115721527204,
+      "vacancy_fraction": 0.0003018624694805157
+    },
+    "fluid correction scale 1.2": {
+      "maximum": 3.817172087988898,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9890452485755892,
+      "vacancy_fraction": 0.0003018624694805157
+    },
+    "no perfect-crystal size extrapolation": {
+      "maximum": 3.8325804073870042,
+      "radius_at_grid_maximum": 0.8025,
+      "fitted_root": 0.9890284552480749,
+      "vacancy_fraction": 0.0003018624694805157
+    }
+  },
+  "stratum_contributions_to_sampling_SE": {
+    "('fluid', 500)": {
+      "maximum": 0.002044253262269903,
+      "radius_at_grid_maximum": 0.0,
+      "fitted_root": 0.00011166907349779336,
+      "vacancy_fraction": 0.0
+    },
+    "('fluid', 256)": {
+      "maximum": 0.002736335285282397,
+      "radius_at_grid_maximum": 0.0,
+      "fitted_root": 4.183759269541769e-05,
+      "vacancy_fraction": 0.0
+    },
+    "('fluid', 864)": {
+      "maximum": 0.001929819577682447,
+      "radius_at_grid_maximum": 0.0,
+      "fitted_root": 5.046282100689074e-05,
+      "vacancy_fraction": 0.0
+    },
+    "('solid', 256)": {
+      "maximum": 0.003834918833422354,
+      "radius_at_grid_maximum": 0.0,
+      "fitted_root": 3.3306690738754696e-16,
+      "vacancy_fraction": 4.4099515205489085e-18
+    },
+    "('solid', 500)": {
+      "maximum": 0.0008758640117623721,
+      "radius_at_grid_maximum": 0.0,
+      "fitted_root": 3.3306690738754696e-16,
+      "vacancy_fraction": 0.0
+    },
+    "('solid', 864)": {
+      "maximum": 0.004140041508049591,
+      "radius_at_grid_maximum": 0.0024494897427833435,
+      "fitted_root": 3.3306690738754696e-16,
+      "vacancy_fraction": 0.0
+    },
+    "('vacancy', 255)": {
+      "maximum": 0.013172532664035721,
+      "radius_at_grid_maximum": 2.482534153247273e-16,
+      "fitted_root": 3.740633032061573e-05,
+      "vacancy_fraction": 7.080267711177514e-06
+    }
+  },
+  "selected_radii": {
+    "0.8": {
+      "fitted_a": 3.813739527930548,
+      "sampling_SE": 0.015158729033006168
+    },
+    "0.95": {
+      "fitted_a": 0.658136522379646,
+      "sampling_SE": 0.05123509793338939,
+      "histogram_ratio_a": 0.6787171320299383,
+      "histogram_ratio_SE": 0.20168582071723495
+    },
+    "0.97": {
+      "fitted_a": 0.267148593859865,
+      "sampling_SE": 0.009189801538093298,
+      "histogram_ratio_a": 0.2988158191436363,
+      "histogram_ratio_SE": 0.1336803205185315
+    },
+    "0.98": {
+      "fitted_a": 0.11298875461221236,
+      "sampling_SE": 0.004521681905204941,
+      "histogram_ratio_a": 0.14523981268189146,
+      "histogram_ratio_SE": 0.09540395011083852
+    },
+    "0.985": {
+      "fitted_a": 0.04713045242918845,
+      "sampling_SE": 0.0026665592653976316,
+      "histogram_ratio_a": 0.05884171399880045,
+      "histogram_ratio_SE": 0.07840128725858289
+    },
+    "0.99": {
+      "fitted_a": -0.010539992202687642,
+      "sampling_SE": 0.0012398825718774938,
+      "histogram_ratio_a": -0.01862963990855271,
+      "histogram_ratio_SE": 0.05713716884181121
+    }
+  },
+  "interval_meaning": "Pointwise sampling SE conditional on EOS, anchor slopes, and the chosen representation. Variations are sensitivity analyses, not confidence limits."
+}
